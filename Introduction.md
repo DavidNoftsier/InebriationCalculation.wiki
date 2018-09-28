@@ -1,4 +1,4 @@
-Welcome to the Inebriation Calculation guide!
+## Welcome to the Inebriation Calculation guide!
 
 Here are some commonly asked questions about the tool.
 
